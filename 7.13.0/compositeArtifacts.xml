@@ -4,6 +4,6 @@
     <property name="p2.atomic.composite.loading" value="true"/>
   </properties>
   <children size="3">
-    <child location="../updatesites/7.13.0.202612260514"/>
+    <child location="../updatesites/7.13.0.202612260516"/>
   </children>
 </repository>
