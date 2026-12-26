@@ -28,5 +28,6 @@
     <child location="7.11.0"/>
     <child location="7.12.0"/>
     <child location="7.13.0"/>
+    <child location="7.13.1"/>
   </children>
 </repository>
